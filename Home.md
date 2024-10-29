@@ -8,7 +8,6 @@ ZeroSyntax is a VSCode extension aimed at helping Command & Conquer Generals/Zer
 ## Overview
 
 
-## Settings
-
+## [Settings:](https://github.com/ViTeXFTW/ZeroSyntax-Server/wiki/Settings)
 
 ## FAQ
